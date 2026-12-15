@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andro Pieter Klemens — Logistics & Hub Operations Specialist</title>
+  <meta name="description" content="Profil profesional Andro Pieter Klemens — Logistics & Hub Operations Specialist dengan latar belakang Multimedia, Desain Grafis, dan Automasi Sistem." />
+  <meta name="keywords" content="Andro Pieter Klemens, AndroKlemens, Logistics Operations, Hub Management, Supply Chain, SPX Express, J&T Cargo, Multimedia, Bekasi" />
+  <meta name="author" content="Andro Pieter Klemens" />
+
+  <!-- Open Graph / Social Media Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://androklemens.vercel.app/" />
+  <meta property="og:title" content="Andro Pieter Klemens — Logistics & Hub Operations Specialist" />
+  <meta property="og:description" content="Profesional operasional logistik & manajemen hub dengan keahlian multimedia, desain grafis, dan automasi pelacakan data." />
+  <meta property="og:image" content="https://androklemens.vercel.app/assets/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Andro Pieter Klemens — Logistics & Hub Operations Specialist" />
+  <meta name="twitter:description" content="Profesional operasional logistik & manajemen hub dengan keahlian multimedia, desain grafis, dan automasi pelacakan data." />
+  <meta name="twitter:image" content="https://androklemens.vercel.app/assets/og-image.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Tailwind CSS & Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            dark: '#0B0F19',
+            card: '#111827',
+            border: '#1F2937',
+            accent: '#F59E0B',
+            accentHover: '#D97706',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-dark text-gray-200 font-sans antialiased selection:bg-accent selection:text-dark">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-lg bg-card border border-accent text-sm text-white shadow-xl">
+    <span class="w-2 h-2 rounded-full bg-accent"></span>
+    <span id="toast-message">Tersalin ke clipboard!</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-dark/85 backdrop-blur-md border-b border-border">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="font-mono font-semibold text-white tracking-tight text-lg">
+        ANDRO<span class="text-accent">.KLEMENS</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-6 text-sm text-gray-400">
+        <a href="#tentang" class="hover:text-white transition">Tentang</a>
+        <a href="#pengalaman" class="hover:text-white transition">Pengalaman</a>
+        <a href="#keahlian" class="hover:text-white transition">Keahlian</a>
+        <a href="#kontak" class="px-3.5 py-1.5 rounded-md bg-accent text-dark font-semibold hover:bg-accentHover transition">Kontak</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white hover:bg-card border border-border">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-card border-b border-border px-5 py-4 space-y-3 text-sm">
+      <a href="#tentang" class="block text-gray-300 hover:text-accent">Tentang & Pencapaian</a>
+      <a href="#pengalaman" class="block text-gray-300 hover:text-accent">Pengalaman Kerja</a>
+      <a href="#keahlian" class="block text-gray-300 hover:text-accent">Keahlian & Pendidikan</a>
+      <a href="#kontak" class="block text-accent font-semibold">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-5">
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 flex flex-col-reverse md:flex-row items-center gap-10 border-b border-border reveal">
+      <div class="flex-1 text-center md:text-left">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-card border border-border text-xs font-mono text-accent mb-5">
+          <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+          Tambun Selatan, Kab. Bekasi • Open to Connect
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-bold text-white tracking-tight leading-tight">
+          Andro Pieter Klemens
+        </h1>
+        <p class="mt-3 text-lg sm:text-xl text-gray-300 font-medium">
+          Logistics & Hub Operations Specialist <span class="text-accent">|</span> Multimedia & Digital Systems Enthusiast
+        </p>
+        <p class="mt-4 text-gray-400 text-sm sm:text-base leading-relaxed max-w-2xl">
+          Profesional operasional logistik dan manajemen hub dengan rekam jejak memimpin alur bongkar muat, penjadwalan docking, serta alokasi manpower skala besar. Memadukan ketajaman operasional lapangan dengan kemampuan desain multimedia dan automasi sistem pelacakan data.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-3">
+          <a href="https://wa.me/6281283307615?text=Halo%20Andro,%20saya%20melihat%20profil%20website%20Anda." target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-accent text-dark font-semibold text-sm hover:bg-accentHover transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            WhatsApp
+          </a>
+          <a href="https://www.linkedin.com/in/androklemens" target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-card border border-border text-white font-medium text-sm hover:border-gray-500 transition">
+            <svg class="w-4 h-4 text-sky-400" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            LinkedIn
+          </a>
+          <a href="assets/CV-Andro.pdf" download
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-card border border-border text-gray-300 font-medium text-sm hover:border-accent hover:text-white transition">
+            <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Photo Slot -->
+      <div class="shrink-0">
+        <div class="relative w-44 h-44 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-accent/60 bg-card shadow-2xl">
+          <img src="assets/foto.jpg" alt="Andro Pieter Klemens"
+               onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+               class="w-full h-full object-cover object-top" />
+          <div id="avatar-fallback" style="display:none;" class="w-full h-full flex-col items-center justify-center bg-gradient-to-br from-gray-800 to-gray-900 text-center p-4">
+            <span class="font-mono text-4xl font-bold text-accent">APK</span>
+            <span class="text-xs text-gray-400 mt-2">Andro Pieter Klemens</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan & Pencapaian Utama -->
+    <section id="tentang" class="py-14 border-b border-border reveal">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl bg-card border border-border card-hover">
+          <div class="text-accent font-mono text-xs uppercase tracking-wider mb-2">Penghargaan Kinerja</div>
+          <h3 class="text-white font-semibold text-lg">Best Performance Award</h3>
+          <p class="text-gray-400 text-sm mt-2 leading-relaxed">
+            Penghargaan resmi dari Gateway Department J&T Cargo Bekasi atas konsistensi pencapaian target dan efisiensi operasional hub.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-card border border-border card-hover">
+          <div class="text-accent font-mono text-xs uppercase tracking-wider mb-2">Kepemimpinan Operasional</div>
+          <h3 class="text-white font-semibold text-lg">Hub, Linehaul & Docking Control</h3>
+          <p class="text-gray-400 text-sm mt-2 leading-relaxed">
+            Berpengalaman mengelola jadwal docking multi-gate (Dock 1–13), koordinasi linehaul, sortir inbound/outbound, hingga alokasi manpower lintas shift.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-card border border-border card-hover">
+          <div class="text-accent font-mono text-xs uppercase tracking-wider mb-2">Efisiensi Digital & Kreatif</div>
+          <h3 class="text-white font-semibold text-lg">Automasi Data & Multimedia</h3>
+          <p class="text-gray-400 text-sm mt-2 leading-relaxed">
+            Membangun sistem pelacakan operasional berbasis Google Sheets & Apps Script serta berpengalaman dalam desain grafis, apparel, dan pengembangan web/bot.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman Kerja -->
+    <section id="pengalaman" class="py-16 border-b border-border reveal">
+      <div class="mb-10">
+        <span class="font-mono text-xs text-accent uppercase tracking-wider">Rekam Jejak</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Pengalaman Kerja</h2>
+      </div>
+
+      <div class="relative border-l border-border ml-3 space-y-10">
+
+        <!-- Item 1 -->
+        <div class="pl-7 relative">
+          <span class="w-3.5 h-3.5 rounded-full bg-accent border-4 border-dark absolute -left-[7.5px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-lg font-semibold text-white">Warehouse & Linehaul Logistics Operations</h3>
+            <span class="font-mono text-xs text-accent bg-accent/10 px-2.5 py-1 rounded w-fit">2024 – Sekarang</span>
+          </div>
+          <p class="text-sm font-medium text-gray-300 mt-0.5">SPX Express (Shopee Express) — Cakung EDC, Jakarta Timur</p>
+          <ul class="mt-3 space-y-1.5 text-sm text-gray-400 list-disc list-inside">
+            <li>Mengelola operasional pelacakan pengiriman, penjadwalan armada linehaul, dan utilisasi area docking (Dock 1 – Dock 13).</li>
+            <li>Mengatur alokasi manpower lintas divisi operasional (Inbound, Sortir LM/Inter DC, Outbound LM/DC) serta pelaporan fasilitas.</li>
+            <li>Mengembangkan otomasi lembar kerja pelacakan operasional harian menggunakan Google Sheets dan Google Apps Script.</li>
+          </ul>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="pl-7 relative">
+          <span class="w-3.5 h-3.5 rounded-full bg-gray-600 border-4 border-dark absolute -left-[7.5px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-lg font-semibold text-white">Gateway PIC / Team Leader Bongkar Muat</h3>
+            <span class="font-mono text-xs text-gray-400 bg-card border border-border px-2.5 py-1 rounded w-fit">Sep 2021 – Jul 2024</span>
+          </div>
+          <p class="text-sm font-medium text-gray-300 mt-0.5">PT. Global Jet Cargo (J&T Cargo) — Cabang Bekasi</p>
+          <ul class="mt-3 space-y-1.5 text-sm text-gray-400 list-disc list-inside">
+            <li>Dipromosikan dari Team Leader Bongkar Muat menjadi Gateway PIC atas performa kerja dan kepemimpinan lapangan.</li>
+            <li>Bertanggung jawab penuh atas kelancaran arus bongkar muat paket kargo, akurasi manifest, dan ketepatan waktu keberangkatan armada.</li>
+            <li>Meraih penghargaan <em>Best Performance Award</em> dari Gateway Department J&T Cargo Bekasi.</li>
+          </ul>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="pl-7 relative">
+          <span class="w-3.5 h-3.5 rounded-full bg-gray-600 border-4 border-dark absolute -left-[7.5px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-lg font-semibold text-white">Printing & Assembling Staff</h3>
+            <span class="font-mono text-xs text-gray-400 bg-card border border-border px-2.5 py-1 rounded w-fit">2020</span>
+          </div>
+          <p class="text-sm font-medium text-gray-300 mt-0.5">PT. Adi Jaya Plastisindo</p>
+          <p class="mt-2 text-sm text-gray-400">Menangani proses pencetakan produksi, perakitan komponen, serta kontrol kualitas hasil cetak sesuai standar operasional.</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="pl-7 relative">
+          <span class="w-3.5 h-3.5 rounded-full bg-gray-600 border-4 border-dark absolute -left-[7.5px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-lg font-semibold text-white">Retail & Apparel Operations</h3>
+            <span class="font-mono text-xs text-gray-400 bg-card border border-border px-2.5 py-1 rounded w-fit">2018 – 2019</span>
+          </div>
+          <p class="text-sm font-medium text-gray-300 mt-0.5">Ruinnation Clothing & Dammit Apparel</p>
+          <p class="mt-2 text-sm text-gray-400">Mengelola operasional toko, pelayanan pelanggan, pencatatan stok produk apparel, serta kebutuhan visual promosi merek.</p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="pl-7 relative">
+          <span class="w-3.5 h-3.5 rounded-full bg-gray-600 border-4 border-dark absolute -left-[7.5px] top-1.5"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <h3 class="text-lg font-semibold text-white">Advertising Agency Staff</h3>
+            <span class="font-mono text-xs text-gray-400 bg-card border border-border px-2.5 py-1 rounded w-fit">2017 – 2018</span>
+          </div>
+          <p class="text-sm font-medium text-gray-300 mt-0.5">PT. Red Eye Utama</p>
+          <p class="mt-2 text-sm text-gray-400">Terlibat dalam produksi materi periklanan, desain komunikasi visual, dan koordinasi eksekusi kampanye klien.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Keahlian & Pendidikan -->
+    <section id="keahlian" class="py-16 border-b border-border reveal">
+      <div class="mb-10">
+        <span class="font-mono text-xs text-accent uppercase tracking-wider">Kompetensi</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Keahlian & Pendidikan</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-xl bg-card border border-border">
+          <h3 class="text-white font-semibold text-base flex items-center gap-2 mb-4">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            Logistics, Operations & Data
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Hub & Gateway Management</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Linehaul & Docking Schedule</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Manpower Allocation</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Loading / Unloading Control</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Microsoft Excel & Office</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Google Sheets & Apps Script</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">SIM A & SIM C</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-xl bg-card border border-border">
+          <h3 class="text-white font-semibold text-base flex items-center gap-2 mb-4">
+            <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+            Multimedia, Desain & Digital
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Adobe Photoshop & CorelDRAW</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Logo & Apparel Screen Print Design</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Foto & Video Editing</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">Web & Node.js Bot Development</span>
+            <span class="px-3 py-1.5 rounded-md bg-dark border border-border text-xs text-gray-300">AI Media & Prompt Engineering</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pendidikan -->
+      <div class="mt-6 p-6 rounded-xl bg-card border border-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span class="font-mono text-xs text-gray-400">Pendidikan Terakhir (Lulus 2015)</span>
+          <h3 class="text-white font-semibold text-base mt-0.5">SMK 10 November Tambun Selatan — Kabupaten Bekasi</h3>
+          <p class="text-sm text-gray-400">Program Studi Teknik Komputer dan Informatika • Kompetensi Keahlian Multimedia</p>
+        </div>
+        <span class="font-mono text-xs text-accent border border-accent/30 bg-accent/10 px-3 py-1.5 rounded-md w-fit">
+          Certified Multimedia
+        </span>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="py-16 reveal">
+      <div class="p-8 sm:p-10 rounded-2xl bg-gradient-to-br from-card to-dark border border-border text-center">
+        <span class="font-mono text-xs text-accent uppercase tracking-wider">Mari Terhubung</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Diskusi Peluang Kerja atau Kolaborasi</h2>
+        <p class="text-gray-400 text-sm sm:text-base max-w-xl mx-auto mt-3">
+          Terbuka untuk diskusi seputar operasional logistik, manajemen supply chain, maupun proyek desain grafis dan pengembangan sistem digital.
+        </p>
+
+        <div class="mt-8 grid sm:grid-cols-3 gap-4 max-w-2xl mx-auto text-left">
+          <div class="p-4 rounded-xl bg-dark border border-border hover:border-accent transition flex flex-col justify-between">
+            <a href="https://wa.me/6281283307615" target="_blank" rel="noopener">
+              <div class="text-xs font-mono text-gray-400">WhatsApp / Telepon</div>
+              <div class="text-sm font-semibold text-white mt-1">+62 812-8330-7615</div>
+            </a>
+            <button onclick="copyText('081283307615', 'Nomor WhatsApp berhasil disalin!')" class="mt-3 text-xs font-mono text-accent hover:underline text-left">
+              Salin Nomor
+            </button>
+          </div>
+
+          <div class="p-4 rounded-xl bg-dark border border-border hover:border-accent transition flex flex-col justify-between">
+            <a href="mailto:ambonpunya69@gmail.com">
+              <div class="text-xs font-mono text-gray-400">Email</div>
+              <div class="text-sm font-semibold text-white mt-1 truncate">ambonpunya69@gmail.com</div>
+            </a>
+            <button onclick="copyText('ambonpunya69@gmail.com', 'Alamat email berhasil disalin!')" class="mt-3 text-xs font-mono text-accent hover:underline text-left">
+              Salin Email
+            </button>
+          </div>
+
+          <div class="p-4 rounded-xl bg-dark border border-border hover:border-accent transition flex flex-col justify-between">
+            <a href="https://www.linkedin.com/in/androklemens" target="_blank" rel="noopener">
+              <div class="text-xs font-mono text-gray-400">LinkedIn</div>
+              <div class="text-sm font-semibold text-white mt-1">/in/androklemens</div>
+            </a>
+            <a href="https://www.linkedin.com/in/androklemens" target="_blank" rel="noopener" class="mt-3 text-xs font-mono text-sky-400 hover:underline">
+              Buka Profil →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-border py-8 text-center text-xs text-gray-500">
+    <p>© 2026 Andro Pieter Klemens • Tambun Selatan, Kabupaten Bekasi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
