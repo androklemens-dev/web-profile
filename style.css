@@ -16,6 +16,49 @@
   background: #F59E0B;
 }
 
+/* Scroll Progress Bar */
+#scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, #F59E0B 0%, #FBBF24 70%, #F59E0B 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+  pointer-events: none;
+}
+
+/* Active Nav Scroll-Spy */
+.nav-link {
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: #F59E0B;
+  border-radius: 9999px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.22s ease;
+}
+
+.nav-link.is-active {
+  color: #FFFFFF;
+}
+
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Card Hover & Spotlight Glow */
 .card-hover {
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
@@ -23,6 +66,105 @@
 .card-hover:hover {
   transform: translateY(-3px);
   border-color: rgba(245, 158, 11, 0.5);
+}
+
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+  --mx: 50%;
+  --my: 50%;
+  --spotlight-opacity: 0;
+}
+
+.spotlight-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--spotlight-opacity);
+  transition: opacity 0.28s ease;
+  background: radial-gradient(
+    360px circle at var(--mx) var(--my),
+    rgba(245, 158, 11, 0.14),
+    rgba(245, 158, 11, 0.04) 40%,
+    transparent 70%
+  );
+  z-index: 0;
+}
+
+.spotlight-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Magnetic Button */
+.magnetic-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.magnetic-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  will-change: transform;
+  pointer-events: none;
+}
+
+/* Profile Photo 3D Tilt */
+.photo-tilt-wrap {
+  perspective: 900px;
+}
+
+.photo-tilt {
+  will-change: transform, box-shadow;
+  transform-style: preserve-3d;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.photo-tilt:hover {
+  border-color: rgba(245, 158, 11, 0.9);
+  box-shadow: 0 20px 45px -12px rgba(245, 158, 11, 0.22), 0 18px 36px -14px rgba(0, 0, 0, 0.65);
+}
+
+/* Skill Badge Micro-Interaction & Stagger */
+.skill-badge {
+  opacity: 0;
+  transform: translateY(10px) scale(0.97);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.reveal.active .skill-badge {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.reveal.active .skill-badge:hover {
+  border-color: rgba(245, 158, 11, 0.55);
+  color: #FFFFFF;
+  background-color: rgba(245, 158, 11, 0.08);
+  transform: translateY(-2px) scale(1);
+}
+
+/* Timeline Stagger Reveal */
+.timeline-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}
+
+.reveal.active .timeline-item {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* Scroll Reveal Animation */
@@ -35,4 +177,15 @@
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Reduced Motion Fallback */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .timeline-item,
+  .skill-badge {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
